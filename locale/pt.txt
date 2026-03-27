@@ -1,0 +1,40 @@
+#: locale=pt
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_CF9F88A8_C077_EAC6_41D2_E7CE8BE71F52.text = Início
+
+## Media
+
+### Image
+imlevel_D4CAD1A2_C621_2156_41DA_04F4D417E73B.url = media/panorama_C82BBDFE_C621_60AE_41D1_73639DD6258F_HS_j52m4d54_pt.png
+
+### Title
+panorama_DD34BF37_C1F5_E7D0_41CD_DF65E53E0B74.label = Banheiro
+panorama_C82BBDFE_C621_60AE_41D1_73639DD6258F.label = Banheiro Suíte
+panorama_DD3619F5_C1F5_6A50_41E5_1E287E55C052.label = Corredor
+panorama_DD1C0A52_C1F6_AE50_41C2_295183E96BDE.label = Cozinha
+panorama_DADD0F24_C1F5_A7F1_41A0_290085885F83.label = Quarto
+panorama_DC31AC78_C1F7_AA51_41E0_C6AF2E1BD418.label = Sala
+panorama_DD6A40C5_C1FA_9AB0_41DF_4A79DBE89D62.label = Suíte
+panorama_DD0C75D1_C1F6_9A50_41D3_4BA8AB4C7482.label = Área de Serviço
+
+## Skin
+
+### Image
+Image_D02A6A9B_C623_2376_41D2_EB2930B1FC3C.url = skin/Image_D02A6A9B_C623_2376_41D2_EB2930B1FC3C_pt.png
+Image_D5A8AF6D_C0AB_6647_41E3_C18541775FB9.url = skin/Image_D5A8AF6D_C0AB_6647_41E3_C18541775FB9_pt.png
+
+### Label
+Label_6E728512_716C_9461_41DA_C9300E9D5155_mobile.text = {{Subtitle}}
+Label_6E728512_716C_9461_41DA_C9300E9D5155.text = {{Subtitle}}
+Label_655882D1_7134_6DE2_41D6_B2EEBDB5FD5A.text = {{title}}
+Label_655882D1_7134_6DE2_41D6_B2EEBDB5FD5A_mobile.text = {{title}}
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Tour exemplo
